@@ -1,3 +1,10 @@
+## [1.1.9](https://github.com/rjlee/actual-auto-backup/compare/v1.1.8...v1.1.9) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([f5ec72b](https://github.com/rjlee/actual-auto-backup/commit/f5ec72b40dc03268e84c64ddf470829b4a0cf84e))
+
 ## [1.1.8](https://github.com/rjlee/actual-auto-backup/compare/v1.1.7...v1.1.8) (2025-11-16)
 
 
